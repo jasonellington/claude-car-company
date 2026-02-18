@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DRIVEFLEET NYC — Premium TLC Car Leasing for Rideshare Drivers</title>
+  <meta name="description" content="NYC's premier TLC car leasing company. Toyota Camry, Honda Accord, Tesla Model Y and more. No credit check, insurance included, 24/7 support. Drive for Uber, Lyft, Via today.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ============ NAVIGATION ============ -->
+  <nav class="nav" id="nav">
+    <div class="nav__container">
+      <a href="#" class="nav__logo">DRIVEFLEET <span>NYC</span></a>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav__menu" id="navMenu">
+        <a href="#fleet" class="nav__link">Fleet</a>
+        <a href="#how-it-works" class="nav__link">How It Works</a>
+        <a href="#why-us" class="nav__link">Why Us</a>
+        <a href="#pricing" class="nav__link">Pricing</a>
+        <a href="#contact" class="nav__link">Contact</a>
+        <a href="#contact" class="btn btn--primary btn--sm nav__cta">Get Started</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <div class="hero__orb hero__orb--1"></div>
+      <div class="hero__orb hero__orb--2"></div>
+      <div class="hero__orb hero__orb--3"></div>
+    </div>
+    <div class="container hero__content">
+      <h1 class="hero__title reveal">Drive More. Pay Less.</h1>
+      <p class="hero__subtitle reveal">NYC's premier TLC car leasing for Uber, Lyft &amp; Via drivers.<br>Get on the road in as little as 24 hours.</p>
+      <div class="hero__actions reveal">
+        <a href="#fleet" class="btn btn--primary btn--lg">Browse Our Fleet</a>
+        <a href="tel:+12125551234" class="btn btn--outline btn--lg">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Call Now
+        </a>
+      </div>
+    </div>
+    <div class="hero__stats reveal">
+      <div class="hero__stat">
+        <strong class="hero__stat-number" data-count="500">0</strong><span>+</span>
+        <span class="hero__stat-label">Vehicles</span>
+      </div>
+      <div class="hero__stat-divider"></div>
+      <div class="hero__stat">
+        <strong class="hero__stat-number">4.9</strong>
+        <svg class="hero__star" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <span class="hero__stat-label">Rating</span>
+      </div>
+      <div class="hero__stat-divider"></div>
+      <div class="hero__stat">
+        <strong class="hero__stat-number">24/7</strong>
+        <span class="hero__stat-label">Support</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FLEET SHOWCASE ============ -->
+  <section class="section fleet" id="fleet">
+    <div class="container">
+      <h2 class="section__title reveal">Our Fleet</h2>
+      <p class="section__subtitle reveal">TLC-ready vehicles maintained to the highest standards</p>
+      <div class="fleet__grid">
+
+        <div class="fleet__card reveal">
+          <div class="fleet__image fleet__image--camry">
+            <span class="fleet__badge">Popular</span>
+            <svg class="fleet__car-icon" viewBox="0 0 200 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M20 55 Q30 55 45 50 Q60 30 80 25 L130 25 Q155 30 165 50 Q175 55 185 55" stroke="currentColor" stroke-width="2.5" fill="none"/>
+              <circle cx="55" cy="58" r="10" stroke="currentColor" stroke-width="2.5" fill="none"/>
+              <circle cx="155" cy="58" r="10" stroke="currentColor" stroke-width="2.5" fill="none"/>
+              <line x1="80" y1="25" x2="85" y2="45" stroke="currentColor" stroke-width="1.5"/>
+              <line x1="120" y1="25" x2="125" y2="45" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <div class="fleet__info">
+            <div class="fleet__header">
+              <h3 class="fleet__name">Toyota Camry</h3>
+              <span class="fleet__type">Sedan &middot; Hybrid</span>
+            </div>
+            <div class="fleet__specs">
+              <span>5 Seats</span>
+              <span>52 MPG</span>
+              <span>TLC Ready</span>
+            </div>
+            <div class="fleet__footer">
+              <p class="fleet__price">From <strong>$375</strong>/week</p>
+              <a href="#contact" class="btn btn--primary btn--sm">Inquire</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="fleet__card reveal">
+          <div class="fleet__image fleet__image--accord">
+            <svg class="fleet__car-icon" viewBox="0 0 200 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M20 55 Q30 55 45 50 Q60 30 80 25 L130 25 Q155 30 165 50 Q175 55 185 55" stroke="currentColor" stroke-width="2.5" fill="none"/>
+              <circle cx="55" cy="58" r="10" stroke="currentColor" stroke-width="2.5" fill="none"/>
+              <circle cx="155" cy="58" r="10" stroke="currentColor" stroke-width="2.5" fill="none"/>
+              <line x1="80" y1="25" x2="85" y2="45" stroke="currentColor" stroke-width="1.5"/>
+              <line x1="120" y1="25" x2="125" y2="45" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <div class="fleet__info">
+            <div class="fleet__header">
+              <h3 class="fleet__name">Honda Accord</h3>
+              <span class="fleet__type">Sedan &middot; Hybrid</span>
+            </div>
+            <div class="fleet__specs">
+              <span>5 Seats</span>
+              <span>48 MPG</span>
+              <span>TLC Ready</span>
+            </div>
+            <div class="fleet__footer">
+              <p class="fleet__price">From <strong>$350</strong>/week</p>
+              <a href="#contact" class="btn btn--primary btn--sm">Inquire</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="fleet__card reveal">
+          <div class="fleet__image fleet__image--tesla">
+            <span class="fleet__badge fleet__badge--electric">Electric</span>
+            <svg class="fleet__car-icon" viewBox="0 0 200 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M18 55 Q28 55 40 48 Q55 25 78 22 L132 22 Q158 25 168 48 Q178 55 188 55" stroke="currentColor" stroke-width="2.5" fill="none"/>
+              <circle cx="55" cy="58" r="10" stroke="currentColor" stroke-width="2.5" fill="none"/>
+              <circle cx="155" cy="58" r="10" stroke="currentColor" stroke-width="2.5" fill="none"/>
+              <line x1="78" y1="22" x2="82" y2="43" stroke="currentColor" stroke-width="1.5"/>
+              <line x1="118" y1="22" x2="122" y2="43" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <div class="fleet__info">
+            <div class="fleet__header">
+              <h3 class="fleet__name">Tesla Model Y</h3>
+              <span class="fleet__type">SUV &middot; Electric</span>
+            </div>
+            <div class="fleet__specs">
+              <span>5 Seats</span>
+              <span>310 mi Range</span>
+              <span>TLC Ready</span>
+            </div>
+            <div class="fleet__footer">
+              <p class="fleet__price">From <strong>$475</strong>/week</p>
+              <a href="#contact" class="btn btn--primary btn--sm">Inquire</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HOW IT WORKS ============ -->
+  <section class="section section--dark how-it-works" id="how-it-works">
+    <div class="container">
+      <h2 class="section__title reveal">How It Works</h2>
+      <p class="section__subtitle reveal">From application to driving in 3 simple steps</p>
+      <div class="steps">
+
+        <div class="step reveal">
+          <div class="step__number">1</div>
+          <div class="step__icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/>
+            </svg>
+          </div>
+          <h3 class="step__title">Apply Online</h3>
+          <p class="step__desc">Fill out our quick application. Just need your TLC license and basic info — no credit check required.</p>
+        </div>
+
+        <div class="steps__connector reveal"></div>
+
+        <div class="step reveal">
+          <div class="step__number">2</div>
+          <div class="step__icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="1" y="3" width="15" height="13" rx="2"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/>
+            </svg>
+          </div>
+          <h3 class="step__title">Pick Your Car</h3>
+          <p class="step__desc">Browse our fleet of TLC-ready vehicles. Choose the car that fits your driving style and budget.</p>
+        </div>
+
+        <div class="steps__connector reveal"></div>
+
+        <div class="step reveal">
+          <div class="step__number">3</div>
+          <div class="step__icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+            </svg>
+          </div>
+          <h3 class="step__title">Start Driving</h3>
+          <p class="step__desc">Pick up your vehicle and start earning immediately. Full insurance and support from day one.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHY CHOOSE US ============ -->
+  <section class="section why-us" id="why-us">
+    <div class="container">
+      <h2 class="section__title reveal">Why Choose Us</h2>
+      <p class="section__subtitle reveal">Everything you need to drive with confidence</p>
+      <div class="benefits">
+
+        <div class="benefit reveal">
+          <div class="benefit__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/>
+            </svg>
+          </div>
+          <h3 class="benefit__title">No Credit Check</h3>
+          <p class="benefit__desc">We believe in second chances. Get approved based on your TLC license, not your credit score.</p>
+        </div>
+
+        <div class="benefit reveal">
+          <div class="benefit__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/>
+            </svg>
+          </div>
+          <h3 class="benefit__title">Flexible Terms</h3>
+          <p class="benefit__desc">Weekly, monthly, or long-term leases. Scale up or down based on your schedule and earnings.</p>
+        </div>
+
+        <div class="benefit reveal">
+          <div class="benefit__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            </svg>
+          </div>
+          <h3 class="benefit__title">Insurance Included</h3>
+          <p class="benefit__desc">Full TLC commercial insurance is included in your lease. No separate policies to worry about.</p>
+        </div>
+
+        <div class="benefit reveal">
+          <div class="benefit__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+          </div>
+          <h3 class="benefit__title">24/7 Roadside</h3>
+          <p class="benefit__desc">Flat tire at 3 AM? We've got you covered. Round-the-clock roadside assistance at no extra charge.</p>
+        </div>
+
+        <div class="benefit reveal">
+          <div class="benefit__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+            </svg>
+          </div>
+          <h3 class="benefit__title">Maintenance Covered</h3>
+          <p class="benefit__desc">Oil changes, brakes, tires — all routine maintenance is included. You focus on driving, we handle the rest.</p>
+        </div>
+
+        <div class="benefit reveal">
+          <div class="benefit__icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+            </svg>
+          </div>
+          <h3 class="benefit__title">TLC Ready</h3>
+          <p class="benefit__desc">Every vehicle comes fully TLC-inspected and plated. Pick up your car and start earning the same day.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRICING PREVIEW ============ -->
+  <section class="section section--dark pricing" id="pricing">
+    <div class="container">
+      <h2 class="section__title reveal">Simple, Transparent Pricing</h2>
+      <p class="section__subtitle reveal">All-inclusive weekly rates — no hidden fees, ever</p>
+      <div class="pricing__grid">
+
+        <div class="pricing__card reveal">
+          <div class="pricing__header">
+            <h3 class="pricing__tier">Economy</h3>
+            <p class="pricing__desc">Perfect for getting started</p>
+          </div>
+          <div class="pricing__price">
+            <span class="pricing__amount">$299</span>
+            <span class="pricing__period">/week</span>
+          </div>
+          <ul class="pricing__features">
+            <li>TLC-inspected vehicle</li>
+            <li>Basic insurance included</li>
+            <li>Routine maintenance</li>
+            <li>24/7 roadside assistance</li>
+            <li>Flexible weekly terms</li>
+          </ul>
+          <a href="#contact" class="btn btn--outline btn--full">Get Started</a>
+        </div>
+
+        <div class="pricing__card pricing__card--featured reveal">
+          <span class="pricing__badge">Most Popular</span>
+          <div class="pricing__header">
+            <h3 class="pricing__tier">Standard</h3>
+            <p class="pricing__desc">Best value for full-time drivers</p>
+          </div>
+          <div class="pricing__price">
+            <span class="pricing__amount">$375</span>
+            <span class="pricing__period">/week</span>
+          </div>
+          <ul class="pricing__features">
+            <li>Hybrid vehicle (50+ MPG)</li>
+            <li>Full commercial insurance</li>
+            <li>All maintenance &amp; repairs</li>
+            <li>24/7 roadside assistance</li>
+            <li>Free replacement vehicle</li>
+            <li>Dedicated account manager</li>
+          </ul>
+          <a href="#contact" class="btn btn--primary btn--full">Get Started</a>
+        </div>
+
+        <div class="pricing__card reveal">
+          <div class="pricing__header">
+            <h3 class="pricing__tier">Premium</h3>
+            <p class="pricing__desc">Top-tier for maximum earnings</p>
+          </div>
+          <div class="pricing__price">
+            <span class="pricing__amount">$475</span>
+            <span class="pricing__period">/week</span>
+          </div>
+          <ul class="pricing__features">
+            <li>Electric or luxury vehicle</li>
+            <li>Premium insurance package</li>
+            <li>All maintenance &amp; repairs</li>
+            <li>24/7 priority roadside</li>
+            <li>Free replacement vehicle</li>
+            <li>Priority support line</li>
+          </ul>
+          <a href="#contact" class="btn btn--outline btn--full">Get Started</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="section testimonials" id="testimonials">
+    <div class="container">
+      <h2 class="section__title reveal">What Our Drivers Say</h2>
+      <p class="section__subtitle reveal">Join hundreds of satisfied drivers across NYC</p>
+      <div class="testimonials__carousel" id="testimonialCarousel">
+        <div class="testimonials__track">
+
+          <div class="testimonial">
+            <div class="testimonial__stars">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <blockquote class="testimonial__quote">"Switched from another rental company and the difference is night and day. The car is always in perfect condition and the weekly rate actually includes everything — no surprise fees."</blockquote>
+            <div class="testimonial__author">
+              <div class="testimonial__avatar">M</div>
+              <div>
+                <p class="testimonial__name">Marcus T.</p>
+                <p class="testimonial__detail">Uber driver &middot; 2 years with DRIVEFLEET NYC</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial">
+            <div class="testimonial__stars">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <blockquote class="testimonial__quote">"I was nervous about leasing my first TLC car, but they made it so easy. Applied on Monday, was driving by Wednesday. The Camry hybrid saves me a fortune on gas too."</blockquote>
+            <div class="testimonial__author">
+              <div class="testimonial__avatar">A</div>
+              <div>
+                <p class="testimonial__name">Aisha R.</p>
+                <p class="testimonial__detail">Lyft driver &middot; 8 months with DRIVEFLEET NYC</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial">
+            <div class="testimonial__stars">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <blockquote class="testimonial__quote">"Best TLC rental in the city, hands down. When my car needed service, they had a replacement ready the same day. I didn't lose a single day of driving."</blockquote>
+            <div class="testimonial__author">
+              <div class="testimonial__avatar">D</div>
+              <div>
+                <p class="testimonial__name">David K.</p>
+                <p class="testimonial__detail">Via driver &middot; 1 year with DRIVEFLEET NYC</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <div class="testimonials__nav">
+          <button class="testimonials__btn" id="prevTestimonial" aria-label="Previous testimonial">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <div class="testimonials__dots" id="testimonialDots">
+            <button class="testimonials__dot testimonials__dot--active" aria-label="Testimonial 1"></button>
+            <button class="testimonials__dot" aria-label="Testimonial 2"></button>
+            <button class="testimonials__dot" aria-label="Testimonial 3"></button>
+          </div>
+          <button class="testimonials__btn" id="nextTestimonial" aria-label="Next testimonial">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="section section--dark faq" id="faq">
+    <div class="container">
+      <h2 class="section__title reveal">Frequently Asked Questions</h2>
+      <p class="section__subtitle reveal">Everything you need to know before getting started</p>
+      <div class="faq__list">
+
+        <div class="faq__item reveal">
+          <button class="faq__question" aria-expanded="false">
+            What do I need to apply for a TLC rental?
+            <svg class="faq__chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq__answer">
+            <p>You'll need a valid TLC license, a clean driving record (no major violations in the past 3 years), a valid state ID or driver's license, and proof of address. That's it — no credit check required.</p>
+          </div>
+        </div>
+
+        <div class="faq__item reveal">
+          <button class="faq__question" aria-expanded="false">
+            Is insurance included in the weekly rate?
+            <svg class="faq__chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq__answer">
+            <p>Yes! Full TLC commercial insurance is included in every lease package. This covers liability, collision, and comprehensive coverage so you can drive with peace of mind.</p>
+          </div>
+        </div>
+
+        <div class="faq__item reveal">
+          <button class="faq__question" aria-expanded="false">
+            How much is the security deposit?
+            <svg class="faq__chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq__answer">
+            <p>Security deposits start at $500 for Economy vehicles and go up to $1,000 for Premium vehicles. The deposit is fully refundable when you return the vehicle in good condition.</p>
+          </div>
+        </div>
+
+        <div class="faq__item reveal">
+          <button class="faq__question" aria-expanded="false">
+            Can I drive for multiple platforms (Uber, Lyft, Via)?
+            <svg class="faq__chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq__answer">
+            <p>Absolutely! All our vehicles are TLC-licensed and approved for use on Uber, Lyft, Via, and any other TLC-approved rideshare or car service platform.</p>
+          </div>
+        </div>
+
+        <div class="faq__item reveal">
+          <button class="faq__question" aria-expanded="false">
+            What happens if the car needs repairs?
+            <svg class="faq__chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq__answer">
+            <p>All routine maintenance and mechanical repairs are covered. If your car needs service, contact us and we'll arrange a same-day replacement vehicle so you don't miss any driving time.</p>
+          </div>
+        </div>
+
+        <div class="faq__item reveal">
+          <button class="faq__question" aria-expanded="false">
+            Is there a minimum lease term?
+            <svg class="faq__chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq__answer">
+            <p>Our standard minimum term is one week. We offer discounts for monthly and long-term commitments. You can return the vehicle at the end of any weekly period with 48 hours notice.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT / CTA ============ -->
+  <section class="section contact" id="contact">
+    <div class="contact__bg">
+      <div class="hero__orb hero__orb--1"></div>
+      <div class="hero__orb hero__orb--2"></div>
+    </div>
+    <div class="container">
+      <div class="contact__grid">
+        <div class="contact__info reveal">
+          <h2 class="contact__title">Ready to Hit the Road?</h2>
+          <p class="contact__subtitle">Fill out the form and one of our team members will get back to you within 2 hours during business hours.</p>
+          <div class="contact__details">
+            <div class="contact__detail">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              <div>
+                <p class="contact__detail-label">Call Us</p>
+                <a href="tel:+12125551234">(212) 555-1234</a>
+              </div>
+            </div>
+            <div class="contact__detail">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+              </svg>
+              <div>
+                <p class="contact__detail-label">Email Us</p>
+                <a href="mailto:info@drivefleetnyc.com">info@drivefleetnyc.com</a>
+              </div>
+            </div>
+            <div class="contact__detail">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+              </svg>
+              <div>
+                <p class="contact__detail-label">Visit Us</p>
+                <p>123 Atlantic Ave, Brooklyn, NY 11201</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <form class="contact__form reveal" id="contactForm" novalidate>
+          <div class="form__group">
+            <label for="name" class="form__label">Full Name</label>
+            <input type="text" id="name" name="name" class="form__input" placeholder="John Doe" required>
+            <span class="form__error"></span>
+          </div>
+          <div class="form__group">
+            <label for="phone" class="form__label">Phone Number</label>
+            <input type="tel" id="phone" name="phone" class="form__input" placeholder="(212) 555-0000" required>
+            <span class="form__error"></span>
+          </div>
+          <div class="form__group">
+            <label for="email" class="form__label">Email Address</label>
+            <input type="email" id="email" name="email" class="form__input" placeholder="john@example.com" required>
+            <span class="form__error"></span>
+          </div>
+          <div class="form__group">
+            <label for="vehicle" class="form__label">Preferred Vehicle</label>
+            <select id="vehicle" name="vehicle" class="form__input form__select">
+              <option value="">Select a vehicle...</option>
+              <option value="toyota-camry">Toyota Camry Hybrid</option>
+              <option value="honda-accord">Honda Accord Hybrid</option>
+              <option value="tesla-model-y">Tesla Model Y</option>
+              <option value="other">Other / Not Sure</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full btn--lg">
+            Send Inquiry
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#" class="nav__logo">DRIVEFLEET <span>NYC</span></a>
+          <p class="footer__tagline">NYC's premier TLC car leasing company. Helping rideshare drivers succeed since 2019.</p>
+          <div class="footer__social">
+            <a href="#" aria-label="Facebook">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" aria-label="Instagram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" aria-label="Twitter / X">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer__links">
+          <h4>Quick Links</h4>
+          <a href="#fleet">Our Fleet</a>
+          <a href="#how-it-works">How It Works</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer__links">
+          <h4>Legal</h4>
+          <a href="#">Terms of Service</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Cookie Policy</a>
+          <a href="#">TLC Compliance</a>
+        </div>
+        <div class="footer__links">
+          <h4>Contact</h4>
+          <a href="tel:+12125551234">(212) 555-1234</a>
+          <a href="mailto:info@drivefleetnyc.com">info@drivefleetnyc.com</a>
+          <p>123 Atlantic Ave<br>Brooklyn, NY 11201</p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 DRIVEFLEET NYC. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
